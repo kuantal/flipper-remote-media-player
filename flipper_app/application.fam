@@ -1,0 +1,12 @@
+App(
+    appid="remote_media_player",
+    name="Remote Media",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="remote_media_player_app",
+    requires=["bt", "gui", "notification"],
+    stack_size=4 * 1024,
+    fap_description="Control PC media players and see album art on your Flipper Zero",
+    fap_category="Bluetooth",
+    fap_version=(1, 0),
+    fap_author="Remote Media Player",
+)
